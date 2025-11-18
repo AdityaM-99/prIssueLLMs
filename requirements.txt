@@ -1,0 +1,6 @@
+requests
+PyGithub
+jsonschema
+sentence-transformers
+faiss-cpu
+python-dotenv
